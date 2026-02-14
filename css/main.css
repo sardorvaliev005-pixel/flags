@@ -1,0 +1,153 @@
+/* alexandria-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Alexandria";
+  font-style: normal;
+  font-weight: 300;
+  src: url("../fonts/alexandria-v6-latin-300.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* alexandria-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Alexandria";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/alexandria-v6-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* alexandria-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Alexandria";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/alexandria-v6-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* alexandria-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Alexandria";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/alexandria-v6-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #ecf2f8;
+}
+.heroo {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 80px;
+}
+.hero:nth-child(1) {
+  background-color: #733fc8;
+  grid-column: 1/3;
+  grid-row: 1/2;
+  padding: 25px;
+  gap: 15px;
+  color: white;
+  border-radius: 10px;
+  background-image: url(../img/“.svg);
+  background-repeat: no-repeat;
+
+  background-position-x: right 70px;
+}
+.hero:nth-child(2) {
+  background-color: #ffffff;
+  grid-column: 1/2;
+  grid-row: 2/3;
+  padding: 25px;
+  border-radius: 10px;
+}
+.hero:nth-child(3) {
+  background-color: #48556a;
+  grid-column: 3/4;
+  grid-row: 1/2;
+  padding: 25px;
+  color: white;
+  border-radius: 10px;
+}
+.hero:nth-child(4) {
+  background-color: white;
+  grid-row: 1/3;
+  grid-column: 4/5;
+  width: 255px;
+  height: 572px;
+  padding: 25px;
+  border-radius: 10px;
+}
+.hero:nth-child(5) {
+  background-color: #19202d;
+  grid-column: 2/4;
+  grid-row: 2/3;
+  padding: 25px;
+  color: #ffffff;
+  border-radius: 10px;
+}
+.card11 {
+  display: flex;
+  gap: 10px;
+}
+.card12 {
+  width: 476;
+  height: 72;
+  top: 317px;
+  left: 243px;
+
+  opacity: 1;
+  margin-top: 15px;
+  h1 {
+    font-family: Barlow Semi Condensed;
+    font-weight: 600;
+    font-size: 20px;
+
+    line-height: 100%;
+    letter-spacing: 0px;
+  }
+}
+.card13 {
+  width: 476;
+  height: 90;
+  top: 405px;
+  left: 243px;
+
+  opacity: 0.7;
+  margin-top: 20px;
+  p {
+    font-family: Barlow Semi Condensed;
+    font-weight: 500;
+    font-size: 13px;
+
+    line-height: 18px;
+    letter-spacing: 0px;
+  }
+}
+@media (max-width: 500px) {
+  .heroo {
+    display: flex;
+    flex-direction: column;
+    .hero:nth-child(1) {
+      background-image: url(../img/“.svg);
+      background-repeat: no-repeat;
+      background-position-x: right 20px;
+    }
+    .card11 {
+      display: flex;
+      align-items: center;
+    }
+  }
+}
+@media (max-width: 1000px) {
+    .heroo{
+       grid-template-columns: repeat(3, 1fr);
+       grid-template-rows: repeat(3, 1fr);
+    }
+
+}
+
